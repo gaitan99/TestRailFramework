@@ -1,0 +1,4 @@
+requests
+gherkin-official
+dotenv
+typer
