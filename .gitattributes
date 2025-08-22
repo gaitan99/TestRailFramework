@@ -1,0 +1,19 @@
+# Automatically normalize line endings to LF in the repository
+* text=auto
+
+# Force LF for common config and code files
+*.py text eol=lf
+*.sh text eol=lf
+*.xml text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.md text eol=lf
+
+# Treat images and binaries as binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.pdf binary
+*.exe binary
+*.dll binary

@@ -315,7 +315,7 @@ as the pipeline does this automatically when merging changes.
 However, all commands are available to be run.  
 In the upper right corner, you can select and run the one you need.
 
-![img.png](img.png)
+![img.png](docs/img.png)
 
 The framework provides two synchronization modes with TestRail: **`init`** and **`sync`**.  
 Each one has a specific purpose and should be used in the correct context.
