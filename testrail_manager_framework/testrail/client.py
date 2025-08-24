@@ -14,7 +14,7 @@ setup_logging()
 
 TIMEOUT_S: Final[int] = 10
 
-TESTRAIL_URL = 'https://spacego.testrail.io/'
+TESTRAIL_URL = 'https://testrailtesttfg.testrail.io/'
 ADD_CASE_ENDPOINT = 'index.php?/api/v2/add_case/'
 GET_SECTIONS_ENDPOINT = 'index.php?/api/v2/get_sections/'
 GET_CASES_ENDPOINT = 'index.php?/api/v2/get_cases/'

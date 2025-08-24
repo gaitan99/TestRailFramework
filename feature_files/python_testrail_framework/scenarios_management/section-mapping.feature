@@ -4,14 +4,14 @@ Feature: Section and subsection mapping from repository to TestRail
     Given Feature files are located under the feature_files root
     And Parent product folder must not be created as a section on TestRail
 
-  @ID_67844
+  @ID_19
   Scenario: Top-level directory becomes a TestRail section only if it contains .feature files
     Given A directory "payments" with a section_description.txt but no .feature files
     When Scripts manages the repository
     Then No section is created on TestRail for "payments"
     And It's response is 200
 
-  @ID_67845
+  @ID_20
   Scenario: Each .feature creates a subsection under its parent section
     Given A directory "auth" containing "login.feature" and "reset-password.feature"
     When Scripts manages the repository
@@ -20,7 +20,7 @@ Feature: Section and subsection mapping from repository to TestRail
     And Subsection "reset-password" exists under "auth"
     And It's response is 200
 
-  @ID_67846
+  @ID_21
   Scenario: Parent folder is ignored in TestRail hierarchy
     Given Feature path "product_x/command_functions/testrail-api-sync-flow.feature"
     When Scripts manages the repository
@@ -28,14 +28,14 @@ Feature: Section and subsection mapping from repository to TestRail
     And Subsection "testrail-api-sync-flow" is created under "command_functions"
     And It's response is 200
 
-  @ID_67847
+  @ID_22
   Scenario: Section description is synced from section_description.txt
     Given Directory "cart" contains section_description.txt with "Shopping cart module"
     When Scripts manages the repository
     Then Section "cart" description equals "Shopping cart module"
     And It's response is 200
 
-  @ID_67848
+  @ID_23
   Scenario: Section description updates when the file changes
     Given Section "cart" exists with description "Shopping cart module"
     And section_description.txt now contains "Cart module – new description"

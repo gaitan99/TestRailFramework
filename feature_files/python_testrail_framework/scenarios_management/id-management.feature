@@ -1,6 +1,6 @@
 Feature: Test case ID management between repository and TestRail
 
-  @ID_67839
+  @ID_14
   Scenario: Create new case when scenario has no ID
     Given Scenario has no ID assigned on it's feature file
     When Scripts manages the scenario
@@ -8,7 +8,7 @@ Feature: Test case ID management between repository and TestRail
     And The new TestRail ID is written into the feature file
     And It's response is 200
 
-  @ID_67840
+  @ID_15
   Scenario: Update existing case when scenario has ID
     Given Scenario has ID assigned on it's feature file
     When Scripts manages the scenario
